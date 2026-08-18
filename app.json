@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "filament_manager",
+    "name": "耗材管理",
     "slug": "filament_manager",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -17,7 +17,19 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.NFC",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO"
+      ],
+      "package": "com.anonymous.filament_manager"
     },
     "web": {
       "output": "static",
@@ -31,6 +43,34 @@
           "backgroundColor": "#208AEF",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
+        }
+      ],
+      "expo-sqlite",
+      [
+        "react-native-nfc-manager",
+        {
+          "nfcPermission": "掃描 NFC 標籤以識別與綁定耗材"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "掃描條碼 / QR 碼以識別與綁定耗材"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "選擇耗材照片作為頭像",
+          "cameraPermission": "拍攝耗材照片作為頭像"
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "存取相簿中的耗材照片",
+          "savePhotosPermission": "將耗材標籤存到相簿以便列印"
         }
       ]
     ],

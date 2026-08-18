@@ -38,6 +38,10 @@ yarn-error.*
 
 example
 
+# gradle mirrors (local dev config)
+gradle-mirrors.init.gradle
+
 # generated native folders
 /ios
 /android
+.sdk-downloads/
